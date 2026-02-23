@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/cinemaAdmin.css">
+</head>
+
+<body>
+    <div class="row">
+        <div class="col-3 menu">
+            <div class="siderbar">
+                <a href="#" id="logo"><img src="Images/logo2.png"></a>
+                <ul>
+                    <li><a href="#"><i class="fa-solid fa-film"></i>Cinema</a></li>
+                    <li><a href="movieAdmin.html"><i class="fa-solid fa-clapperboard"></i>Movie</a></li>
+                    <li><a href="timeAdmin.html"><i class="fa-solid fa-clock"></i>Time</a></li>
+                    <li><a href="seatAdmin.html"><i class="fa-solid fa-chair"></i>Seat</a></li>
+                </ul>
+            </div>
+
+        </div>
+        <div class="col-9 formtable">
+            <h2>Add Cinema</h2>
+            <form id="cinemaForm">
+                <input type="text" name="name" id="name" class="form-control" placeholder="Enter Name">
+                <span id="nameerr"></span>
+
+                <input type="text" name="email" id="email" class="form-control" placeholder="Enter Email">
+                <span id="emailerr"></span>
+
+                <input type="text" name="mobile" id="mobile" class="form-control" placeholder="Enter mobile No">
+                <span id="mobileerr"></span>
+
+                <label for="image">Select Image</label>
+                <input type="file" name="image" id="image" class="form-control" onchange="handleDispImage()">
+                <img src="" alt="" height="50px" width="100px" name="dispcinema-img" id="dispcinema-img">
+
+                <textarea rows="2" name="address" id="address" class="form-control"
+                    placeholder="Enter Address"></textarea>
+                <span id="addresserr"></span>
+
+            
+                <input type="submit" class="btn btn-success m-btn" value="Add Cinema">
+            </form>
+
+            <div id="display-data">
+
+            </div>
+            <!-- <table class="table">
+                <thead class="table-info">
+                    <tr>
+                        <th>Cinema Name</th>
+                        <th>Email</th>
+                        <th>Mobile No</th>
+                        <th>Description</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Friday</td>
+                        <td>Friday@gmail.com</td>
+                        <td>1234567890</td>
+                        <td class="add">Lorem ipsum dolor sit amet consectetur adipisicing elit. Similique commodi ipsam,</td>
+                        <td>
+                            <button type="button" class="btn btn-light"><i
+                                    class="fa-solid fa-pen-to-square edit"></i></button>
+                            <button type="button" class="btn btn-light"><i
+                                    class="fa-solid fa-trash delete"></i></button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Friday</td>
+                        <td>Friday@gmail.com</td>
+                        <td>1234567890</td>
+                        <td class="add">Lorem ipsum dolor sit amet consectetur adipisicing elit. Similique commodi ipsam,</td>
+                        <td>
+                            <button type="button" class="btn btn-light"><i
+                                    class="fa-solid fa-pen-to-square edit"></i></button>
+                            <button type="button" class="btn btn-light"><i
+                                    class="fa-solid fa-trash delete"></i></button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table> -->
+        </div>
+    </div>
+
+
+    <script src="js/cinemaAdmin.js"></script>
+</body>
+
+</html>

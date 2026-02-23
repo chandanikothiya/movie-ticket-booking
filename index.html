@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/index.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-lg ">
+            <div class="container">
+                <div class="firstnav">
+                    <a class="navbar-brand" href="index.html"><img src="Images/logo.png"></a>
+                    <form class="form-inline">
+                        <input class="form-control mr-sm-2 search" type="search" placeholder="Search"
+                            aria-label="Search">
+                    </form>
+                </div>
+                <div>
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="navbar-nav mr-auto">
+                            <li class="nav-item active">
+                                <a class="nav-link" href="#">Home</a>
+                            </li>
+                            <li class="nav-item active">
+                                <a class="nav-link" href="allcinema.html">Cinema</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="allmovie.html">Movies</a>
+                            </li>
+                        </ul>
+                        <form id="nav-formbtn">
+                            <a class="btn btn-success sbtn signbtn" href="#" id="form-link">sign in</span></a>
+                            <a class="btn btn-success mbbtn signbtn" href="mybooking.html" id="mbbtn">My Booking</span></a>
+                            <a class="btn btn-danger sobtn signbtn" href="#" id="sobtn">sign out</span></a>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div id="sign-form">
+        <div class="container sign-form">
+            <div class="row signupin-form">
+                <div class="col-6 sign-img">
+                    <img src="Images/mcinema.jpg" alt="">
+                </div>
+                <div class="col-6 form-text">
+                    <i class="fa-regular fa-circle-xmark" id="close-icone"></i>
+                    <h2>Welcome to Ticket waves</h2>
+                    <div class="row buttons">
+                        <button class="col-6 btn" id="signup-btn">Signup</button>
+                        <button class="col-6 btn btn-secondary" id="signin-btn">SignIn</button>
+                    </div>
+
+                    <!-- signup form -->
+                    <form id="signup-form" class="col-9">
+                        <input type="text" class="form-control input" id="name" placeholder="Enter Full Name">
+                        <span id="nerr"></span>
+
+                        <input type="text" class="form-control input" id="email" placeholder="Enter Email">
+                        <span id="emailerr"></span>
+
+                        <input type="text" class="form-control input" id="pass" placeholder="Enter Password">
+                        <span id="passerr"></span>
+
+                        <input type="text" class="form-control input" id="cpass" placeholder="Confirm Password">
+                        <span id="cpasserr"></span>
+
+                        <input type="text" class="form-control input" id="mno" placeholder="Enter Mobile No ">
+                        <span id="mnoerr"></span>
+
+                        <select class="form-select input" aria-label="Default select example" id="gender">
+                            <option selected value="0">Select Gender</option>
+                            <option value="male">Male</option>
+                            <option value="female">Female</option>
+                            <option value="other">Other</option>
+                        </select>
+                        <span id="gendererr"></span>
+                        <input type="submit" class="btn btn-success btn-sign" value="Signup"></input>
+                    </form>
+
+                    <!-- signin-form -->
+                    <form id="signin-form" class="col-9">
+                        <input type="text" class="form-control input" id="emailid" placeholder="Enter Email">
+                        <span id="emailerr"></span>
+
+                        <input type="text" class="form-control input" id="password" placeholder="Enter Password">
+                        <span id="passworderr"></span>
+
+                        <a href="#" id="fpass">Forget Password</a>
+                        <input type="submit" class="btn btn-success btn-sign" value="SignIn"></input>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main id="main">
+        <section id="cinema">
+            <div class="container">
+                <h3>Cinemas List</h3>
+                <div class="row cinema-data" id="cinema-data">
+                </div>
+            </div>
+        </section>
+
+        <section id="movie">
+            <div class="container">
+                <h3 id="movie-list">Movie List</h3>
+                <div class="row movie-data" id="movie-data">
+                </div>
+            </div>
+        </section>
+
+        <section id="cinema-img">
+            <div class="lcinema-img">
+                <img src="Images/mcinema.jpg" alt="m">
+                <div class="text">
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Provident nam quas asperiores,
+                        accusantium deserunt omnis reprehenderit veniam? Dolorem sequi harum pariatur rem ab facere
+                        recusandae dolorum facilis aperiam, veniam tenetur.</p>
+                </div>
+            </div>
+        </section>
+
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-4">
+                    <a class="navbar-brand logo" href="index.html"><img src="Images/logo.png" alt="logo"></a>
+                    <p class="desc-f">Lorem ipsum dolor sit amet consectetur adipisicing elit. </p>
+                </div>
+                <div class="col-2">
+                    <div class="pages">
+                        <h6>Pages</h6>
+                        <ul>
+                            <li><a href="#"></a>Movie</li>
+                            <li><a href="#"></a>Cinema</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-3">
+                    <div class="service">
+                        <h6>service</h6>
+                        <ul>
+                            <li><a href="#"></a>Ticket Booking</li>
+                            <li><a href="#"></a>Snacks Pre-Order</li>
+                            <li><a href="#"></a>Secure Payment</li>
+                            <li><a href="#"></a>24/7 Customer Support</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-3">
+                    <h6>Contact US</h6>
+                    <ul>
+                        <li>
+                            <a href="#">
+                                <i class="fa-solid fa-location-dot"></i>
+                                23 movie street, mubai, India
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <i class="fa-solid fa-envelope"></i>
+                                ticketwaves@gmail.com
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <i class="fa-solid fa-phone"></i>
+                                +97 888 8888
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/index.js"></script>
+    <script src="js/form.js"></script>
+    <script src="js/navbar.js"></script>
+</body>
+
+</html>

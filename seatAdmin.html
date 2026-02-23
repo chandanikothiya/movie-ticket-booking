@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/cinemaAdmin.css">
+    <style>
+        #startdate,
+        #enddate {
+            width: 75%;
+            margin-left: 20px;
+        }
+
+        .date-row {
+            display: flex;
+            align-items: center;
+        }
+
+        .date-label {
+            width: 20%;
+        }
+
+        #movie {
+            display: none;
+        }
+
+        #time {
+            width: 80%;
+            margin-top: 0;
+        }
+
+        .trow {
+            display: flex;
+            padding-top: 20px;
+            justify-content: space-between;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="row">
+        <div class="col-3 menu">
+            <div class="siderbar">
+                <a href="#" id="logo"><img src="Images/logo2.png"></a>
+                <ul>
+                    <li><a href="cinemaAdmin.html"><i class="fa-solid fa-film"></i>Cinema</a></li>
+                    <li><a href="movieAdmin.html"><i class="fa-solid fa-clapperboard"></i>Movie</a></li>
+                    <li><a href="timeAdmin.html"><i class="fa-solid fa-clock"></i>Time</a></li>
+                    <li><a href="#"><i class="fa-solid fa-chair"></i>Seat</a></li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="col-9 formtable">
+            <h2>Add Seat</h2>
+            <div class="form">
+                <form id="seatform">
+                    <select class="form-select" id="cinemalist">
+
+                    </select>
+                    <span id="cerr"></span>
+
+                    <select class="form-select" id="movielist">
+
+                    </select>
+                    <span id="merr"></span>
+
+                    <select class="form-select" id="datelist">
+
+                    </select>
+                    <span id="derr"></span>
+
+                    <select class="form-select" id="timelist">
+
+                    </select>
+                    <span id="terr"></span>
+
+                    <input type="text" class="form-control" id="seatno" placeholder="How Many Seat">
+                    <span id="seaterr"></span>
+
+                    <input type="text" class="form-control" id="seatprice" placeholder="Enter Seat Price">
+                    <span id="perr"></span>
+
+                    <input type="submit" class="btn btn-success m-btn" value="Add Seat">
+
+                </form>
+            </div>
+
+            <div id="display-data">
+
+            </div>
+
+        </div>
+    </div>
+
+    <script src="js/seatAdmin.js"></script>
+</body>
+
+</html>

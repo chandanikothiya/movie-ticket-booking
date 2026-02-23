@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/cinemaAdmin.css">
+    <style>
+        .movie-formtable h2 {
+            margin: 20px 0;
+        }
+
+        #displaym-data {
+            margin-top: 50px;
+        }
+
+        #displaym-data img {
+            height: 100px;
+        }
+
+        select {
+            margin-top: 20px;
+        }
+        #sformat{
+            margin-top:10px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="row">
+        <div class="col-3 menu">
+            <div class="siderbar">
+                <a href="#" id="logo"><img src="Images/logo2.png"></a>
+                <ul>
+                    <li><a href="cinemaAdmin.html"><i class="fa-solid fa-film"></i>Cinema</a></li>
+                    <li><a href="#"><i class="fa-solid fa-clapperboard"></i></i>Movie</a></li>
+                    <li><a href="timeAdmin.html"><i class="fa-solid fa-clock"></i>Time</a></li>
+                    <li><a href="seatAdmin.html"><i class="fa-solid fa-chair"></i>Seat</a></li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="col-9 formtable">
+            <h2>Add Movie</h2>
+            <form id="movieForm">
+                <select class="form-select" id="cinemalist">
+
+                </select>
+
+                <input type="text" name="name" id="name" class="form-control" placeholder="Enter Movie Name">
+                <span id="nameerr"></span>
+
+                <label for="mposter">Add Poster</label>
+                <input type="file" name="mposter" id="mposter" class="form-control" onchange="displayPoster()">
+                <img src="" alt="" name="movie-poster" id="movie-poster" width="100px" height="50px">
+                <span id="imgerr"></span><br>
+
+               <label for="lang">Language</label>
+                <select class="form-select" id="lang">
+                    <option value="0">--select Language--</option>
+                    <option value="gujarati">Gujrati</option>
+                    <option value="hindi">Hindi</option>
+                    <option value="english">English</option>
+                </select>
+
+
+                <input type="text" name="rate" id="rate" class="form-control" placeholder="Enter rating">
+                <span id="rateerr"></span>
+
+                <label for="sformat">Screen Format</label>
+                <select class="form-select" id="sformat">
+                    <option value="0">--select Screen Format--</option>
+                    <option value="2d">2D</option>
+                    <option value="3d">3D</option>
+                </select>
+
+                <input type="text" name="stime" id="stime" class="form-control" placeholder="Enter Show Duration">
+                <span id="timeerr"></span>
+                
+                 <textarea rows="2" name="desc" id="desc" class="form-control"
+                    placeholder="About Movie"></textarea>
+                <span id="descserr"></span>
+
+                <input type="submit" class="btn btn-success m-btn" value="Add Movie">
+            </form>
+
+            <div id="displaym-data">
+            </div>
+        </div>
+    </div>
+
+    <script src="js/movieAdmin.js"></script>
+</body>
+
+</html>
